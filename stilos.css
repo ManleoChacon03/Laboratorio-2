@@ -1,0 +1,1092 @@
+#carousel_HomeIndex .carousel-caption .btn {
+  opacity: .8;
+}
+
+#carousel_HomeIndex .carousel-caption .btn:hover {
+  opacity: 1;
+}#carousel_Admisiones2024 .carousel-caption {
+  left: 0;
+  text-align: center;
+  top: 23%;
+}
+
+#carousel_Admisiones2024 .carousel-caption label {
+  color: #fff;
+  font-family: "Lato-BlackItalic";
+  font-size: 15vw;
+  text-shadow: -3px -5px 9px #000;
+}
+
+#carousel_Admisiones2024 .carousel-caption span {
+  color: #00bcff;
+  font-size: 18vw;
+}
+
+
+#carousel_Admisiones2024 .carousel-caption i {
+  font-size: 6vw;
+  font-style: normal;
+  margin-left: 28%;
+  width: 44%;
+}
+
+@media (min-width: 576px) {
+
+  #carousel_Admisiones2024 .carousel-caption {
+    top: 21%;
+  }
+
+  #carousel_Admisiones2024 .carousel-caption label {
+    font-size: 14vw;
+  }
+
+  #carousel_Admisiones2024 .carousel-caption span {
+    font-size: 17vw;
+  }
+
+}
+
+@media (min-width: 768px) {
+
+  #carousel_Admisiones2024 .carousel-caption {
+    left: 10%;
+    text-align: left;
+    top: 48%;
+  }
+
+  #carousel_Admisiones2024 .carousel-caption label {
+    font-size: 10vw;
+    text-align: left;
+  }
+
+  #carousel_Admisiones2024 .carousel-caption span {
+    font-size: 11vw;
+  }
+
+}
+
+@media (min-width: 768px) {
+
+  #carousel_Admisiones2024 .carousel-caption i {
+    font-size: 4vw;
+    margin-left: unset;
+    width: unset;
+  }
+
+}
+
+@media (min-width: 1200px) {
+
+  #carousel_Admisiones2024 .carousel-caption {
+    left: unset;
+    right: 8%;
+    text-align: right;
+    top: 57%;
+  }
+
+  #carousel_Admisiones2024 .carousel-caption label {
+    font-size: 6.5vw;
+    text-align: right;
+  }
+
+  #carousel_Admisiones2024 .carousel-caption span {
+    font-size: 7vw;
+  }
+
+  #carousel_Admisiones2024 .carousel-caption i {
+    font-size: 3vw;
+  }
+
+}
+
+@media (min-width: 1400px) {
+
+  #carousel_Admisiones2024 .carousel-caption {
+    top: 64%;
+  }
+
+}#carousel_Admisiones2024 .carousel-caption {
+  left: 0;
+  text-align: center;
+  top: 23%;
+}
+
+#carousel_Admisiones2024 .carousel-caption label {
+  color: #fff;
+  font-family: "Lato-BlackItalic";
+  font-size: 15vw;
+  text-shadow: -3px -5px 9px #000;
+}
+
+#carousel_Admisiones2024 .carousel-caption span {
+  color: #00bcff;
+  font-size: 18vw;
+}
+
+@media (min-width: 576px) {
+
+  #carousel_Admisiones2024 .carousel-caption {
+    top: 21%;
+  }
+
+  #carousel_Admisiones2024 .carousel-caption label {
+    font-size: 14vw;
+  }
+
+  #carousel_Admisiones2024 .carousel-caption span {
+    font-size: 17vw;
+  }
+
+}
+
+@media (min-width: 768px) {
+
+  #carousel_Admisiones2024 .carousel-caption {
+    left: 10%;
+    text-align: left;
+    top: 48%;
+  }
+
+  #carousel_Admisiones2024 .carousel-caption label {
+    font-size: 10vw;
+    text-align: left;
+  }
+
+  #carousel_Admisiones2024 .carousel-caption span {
+    font-size: 11vw;
+  }
+
+}
+
+@media (min-width: 1200px) {
+
+  #carousel_Admisiones2024 .carousel-caption {
+    left: unset;
+    right: 8%;
+    text-align: right;
+    top: 64%;
+  }
+
+  #carousel_Admisiones2024 .carousel-caption label {
+    font-size: 5.0vw !important;
+    text-align: right;
+  }
+
+  #carousel_Admisiones2024 .carousel-caption span {
+    font-size: 5.0vw !important;
+  }
+
+}
+
+@media (min-width: 1400px) {
+
+  #carousel_Admisiones2024 .carousel-caption {
+    top: 67%;
+  }
+
+}#carousel_Facultad .carousel-caption {
+  left: 0;
+  text-align: center;
+  top: 15.5%;
+}
+
+#carousel_Facultad .carousel-caption label {
+  color: #fff;
+  font-family: "Lato-BlackItalic";
+  font-size: 13vw;
+  text-shadow: -3px -5px 9px #000;
+}
+
+#carousel_Facultad .carousel-caption span {
+  color: #00bcff;
+  font-size: 12.5vw;
+}
+
+@media (min-width: 576px) {
+
+  #carousel_Facultad .carousel-caption {
+    top: 20%;
+  }
+
+  #carousel_Facultad .carousel-caption label {
+    font-size: 9vw;
+  }
+
+  #carousel_Facultad .carousel-caption span {
+    font-size: 11vw;
+  }
+
+}
+
+@media (min-width: 768px) {
+
+  #carousel_Facultad .carousel-caption {
+    left: unset;
+    text-align: right;
+    top: 64%;
+    right: 14%;
+  }
+
+  #carousel_Facultad .carousel-caption label {
+    font-size: 6vw;
+  }
+
+  #carousel_Facultad .carousel-caption span {
+    font-size: 7.5vw;
+    margin-right: -8%;
+  }
+
+  #carousel_Facultad .carousel-caption .btn {
+    margin-right: -8%;
+  }
+
+}
+
+@media (min-width: 1200px) {
+
+  #carousel_Facultad .carousel-caption {
+    top: 63%;
+  }
+
+  #carousel_Facultad .carousel-caption label {
+    font-size: 4vw;
+  }
+
+  #carousel_Facultad .carousel-caption span {
+    font-size: 4.5vw;
+    margin-right: -4%;
+  }
+
+  #carousel_Facultad .carousel-caption .btn {
+    margin-right: -4%;
+  }
+
+}.flipbox-carousel {
+  padding-bottom: 15px;
+  margin-top: -45px;
+}
+
+.flipbox-carousel .flipbox_front,
+.flipbox-carousel .flipbox_back {
+  border-bottom: 5px;
+  border-radius: 10px;
+  box-shadow: rgba(0,0,0,0.35) 0px 5px 15px;
+  font-weight: 600;
+}
+
+.flipbox-carousel .flipbox_front {
+  background-color: #fff;
+  color: rgba(29,148,207,255);
+}
+
+.flipbox-carousel .flipbox_back {
+  background-color: #2984bb;
+  color: #fff;
+}
+
+.flipbox-carousel .flipbox-icon {
+  background-image: url('../../img/flipbox-icon.svg');
+  background-repeat: no-repeat;
+  color: #fff;
+  height: 70px;
+  margin: 0 auto;
+  width: 70px;
+}
+
+.flipbox-carousel .flipbox-icon .fi {
+  font-size: 33px;
+  margin-top: 10px;
+  margin-left: -10px;
+}
+
+@media (min-width: 576px) {
+
+  .flipbox-carousel {
+    margin-top: -50px;
+  }
+
+}
+
+@media (min-width: 768px) {
+
+  .flipbox-carousel {
+    margin-top: -60px;
+  }
+
+}
+
+@media (min-width: 992px) {
+
+  .flipbox-carousel {
+    margin-top: -65px;
+  }
+
+}
+
+@media (min-width: 992px) and (max-width: 1199px) {
+
+  .offset-lg-1_5 {
+    margin-left: 12.5%;
+  }
+
+}
+
+@media (min-width: 1200px) {
+
+  .offset-xl-1_5 {
+    margin-left: 12.5%;
+  }
+
+}#juan-8_32 label,
+#juan-8_32 cite {
+  font-family: "Lato-BlackItalic";
+}
+
+#juan-8_32 label,
+#juan-8_32 blockquote {
+  color: #003366;
+}
+
+#juan-8_32 blockquote {
+  color: #003366;
+  font-family: "Prescious Soul";
+}
+
+#juan-8_32 cite {
+  color: #c22f2e;
+}#CampusUniversitario .wrapper {
+  display: flex;
+  flex-direction: column;
+  height: 120vh;
+}
+
+#CampusUniversitario .wrapper-item {
+  background-position: center;
+  background-size: cover;
+  background-repeat: none;
+  flex: 1;
+  transition: .8s;
+}
+
+#CampusUniversitario .wrapper-item:hover {
+  flex: 9;
+}
+
+#CampusUniversitario .wrapper-item.disabled a::before {
+  background: rgba(0,0,0,0.5);
+  content: "";
+  display: block;
+  height: 100%;
+  left: 0;
+  position: absolute;
+  top: 0;
+  width: 100%;
+}
+
+#CampusUniversitario a {
+  font-family: "Lato-BlackItalic";
+}
+
+#CampusUniversitario a span {
+  font-family: "Lato-LightItalic";
+}
+
+#CampusUniversitario figure {
+  color: #003366;
+  font-family: "Prescious Soul";
+  letter-spacing: 1.5px;
+}
+
+@media (min-width: 576px) {
+
+  #CampusUniversitario figure {
+    letter-spacing: 3px;
+  }
+
+}
+
+@media (min-width: 992px) {
+
+  #CampusUniversitario figure blockquote {
+    font-size: 57px;
+    white-space: nowrap;
+  }
+
+  #CampusUniversitario .wrapper {
+    height: 150vh;
+  }
+
+}
+
+@media (min-width: 1200px) {
+
+  #CampusUniversitario figure blockquote {
+    font-size: 70.5px;
+  }
+
+}
+
+@media (min-width: 1400px) {
+
+  #CampusUniversitario figure blockquote {
+    font-size: 83.9px;
+  }
+
+}#CentroUniversitario__all .display-2 {
+  font-family: "Lato-LightItalic";
+}
+
+#CentroUniversitario__all .display-2 b {
+  font-family: "Lato-BlackItalic";
+}
+
+#CentroUniversitario__all .st23:hover,
+#CentroUniversitario__all .st23.fill,
+#GT-AV:hover,
+#GT-AV.fill {
+  cursor: pointer;
+  fill:#00bfff;
+}
+
+#CentroUniversitario__all .marker {
+  left: 0;
+  position: absolute;
+  top: 0;
+  transform: translateX( calc(-50% + 2%)) translateY( calc(-100% + 4%));
+  transition: .5s;
+  width: 3%;
+}
+
+#CentroUniversitario__all .marker:hover {
+  z-index: 1;
+}
+
+#CentroUniversitario__all .campus {
+  width: 5%;
+}
+
+#CentroUniversitario__all .guatemala {
+  left: 44%;
+  top: 72%;
+  width: 7%;
+}
+
+#CentroUniversitario__all .huehuetenango {
+  left: 23%;
+  top: 59%;
+}
+
+#CentroUniversitario__all .jutiapa {
+  left: 58%;
+  top: 78%;
+}
+
+#CentroUniversitario__all .quetzaltenango {
+  left: 20%;
+  top: 67%;
+}
+
+#CentroUniversitario__all .altaverapaz {
+  left: 41%;
+  top: 49%;
+}
+
+#CentroUniversitario__all .bajaverapaz {
+  left: 50%;
+  top: 62%;
+}
+
+#CentroUniversitario__all .chimaltenango {
+  left: 36%;
+  top: 70%;
+}
+
+#CentroUniversitario__all .chiquimula {
+  left: 67%;
+  top: 69%;
+}
+
+#CentroUniversitario__all .elprogreso {
+  left: 55%;
+  top: 67%;
+}
+
+#CentroUniversitario__all .escuintla {
+  left: 37%;
+  top: 78%;
+}
+
+#CentroUniversitario__all .izabal {
+  left: 93%;
+  top: 50%;
+}
+
+#CentroUniversitario__all .jalapa {
+  left: 54%;
+  top: 72%;
+}
+
+#CentroUniversitario__all .peten {
+  left: 53%;
+  top: 27%;
+}
+
+#CentroUniversitario__all .quiche {
+  left: 28%;
+  top: 64%;
+}
+
+#CentroUniversitario__all .retalhuleu {
+  left: 12%;
+  top: 76%;
+}
+
+#CentroUniversitario__all .sacatepequez {
+  left: 38%;
+  top: 74%;
+}
+
+#CentroUniversitario__all .sanmarcos {
+  left: 6%;
+  top: 65%;
+}
+
+#CentroUniversitario__all .santarosa {
+  left: 50%;
+  top: 79%;
+}
+
+#CentroUniversitario__all .solola {
+  left: 28%;
+  top: 68%;
+}
+
+#CentroUniversitario__all .suchitepequez {
+  left: 20%;
+  top: 75%;
+}
+
+#CentroUniversitario__all .totonicapan {
+  left: 25%;
+  top: 66%;
+}
+
+#CentroUniversitario__all .zacapa {
+  left: 68%;
+  top: 65%;
+}
+
+#CentroUniversitario__all .tooltip {
+  --bs-tooltip-bg: #fff !important;
+}
+
+#CentroUniversitario__all .tooltip .tooltip-inner {
+  background: #ffffff !important;
+  text-align: left !important;
+}
+
+#CentroUniversitario__all .escuintla .tooltip .tooltip-inner {
+  max-width: 250px;
+}
+
+#CentroUniversitario__all .tooltip .container {
+  width: 250px;
+}
+
+#CentroUniversitario__all .marker[aria-describedby^="tooltip"] {
+  z-index: 2;
+}
+
+#CentroUniversitario__all .tooltip .tooltip-inner,
+#CentroUniversitario__all .tooltip a {
+  color: #707070;
+  text-decoration: none;
+}
+
+#CentroUniversitario__all .tooltip h6 {
+  color: #123264;
+}
+
+#CentroUniversitario__all .sedes img {
+  width: 100%;
+}
+
+#CentroUniversitario__all h5 {
+  color: #003366;
+  font-family: "Urbanist-ExtraLightItalic";
+}
+
+#CentroUniversitario__all h5 strong {
+  font-family: "Urbanist-ExtraBoldItalic";
+}
+
+@media (min-width: 576px) {
+
+  #CentroUniversitario__all .sedes img {
+    width: 90%;
+  }  
+
+}
+
+@media (min-width: 576px) {
+
+  #CentroUniversitario__all .sedes img {
+    width: 80%;
+  }  
+
+}
+
+@media (min-width: 992px) {
+  
+  #CentroUniversitario__all .sedes {
+    position: absolute;
+    top: 25%;
+    right: 0%;
+    z-index: 1;
+  }
+
+  #CentroUniversitario__all .sedes img {
+    width: 90%;
+  }
+
+  #CentroUniversitario__all .section-title {
+    position: absolute;
+    top: 67%;
+    right: 1%;
+    z-index: 1;
+  } 
+
+  #CentroUniversitario__all h5 {
+    font-size: 3vw;
+  }
+
+  #CentroUniversitario__all h5 strong {
+    font-size: 4.4vw;
+  }
+
+}
+
+@media (min-width: 1200px) {
+
+  #CentroUniversitario__all .px-md-5 {
+    padding-right: 8rem !important;
+    padding-left: 2rem !important;
+  }
+
+}
+
+@media (min-width: 1400px) {
+
+  #CentroUniversitario__all .sedes {
+    right: 5%;
+  }
+
+  #CentroUniversitario__all .section-title {
+    right: 1%;
+  }
+
+  #CentroUniversitario__all h5 {
+    font-size: 37.5px;
+  }
+
+  #CentroUniversitario__all h5 strong {
+    font-size: 51.5px;
+  }
+
+}#Umg .display-2 {
+  font-family: "Lato-LightItalic";
+}
+
+#Umg .display-2 b {
+  font-family: "Lato-BlackItalic";
+}
+
+#Umg .resumen {
+  background: url("../../img/edificios/guatemala/Edificio_L.webp") no-repeat fixed center center;
+  min-height: 720px;
+}
+
+#Umg .resumen::before {
+  background: rgba(0,51,102,.8);
+  content: "";
+  display: block;
+  height: 100%;
+  left: 0;
+  position: absolute;
+  top: 0;
+  width: 100%;
+}
+
+#Umg .resumen .counter,
+#Umg .resumen .num {
+  font-family: "Urbanist-Bold";
+  font-size: 40px;
+}
+
+#Umg .Estudiante {
+  bottom: 0;
+  height: 121%;
+  position: absolute;
+  right: -70px;
+}
+
+#Umg figure {
+  background: rgba(255,255,255,.7);
+  border-top-right-radius: 30px;
+  border-top-left-radius: 30px;
+  bottom: -17px;
+  color: #07325c;
+  font-size: 14px;
+  right: 0;
+}
+
+#Umg .figure-caption.estudiante {
+  background: rgba(255,255,255,.7);
+  border-top-right-radius: 30px;
+  border-top-left-radius: 30px;
+  bottom: 0;
+  color: #07325c;
+  font-size: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+@media (min-width: 576px) {
+
+  #Umg .resumen .counter,
+  #Umg .resumen .num {
+    font-size: 45px;
+  }
+
+}
+
+@media (min-width: 768px) {
+
+  #Umg .resumen {
+    min-height: 320px;
+  }
+
+}
+
+@media (min-width: 576px) {
+
+  #Umg .resumen .counter,
+  #Umg .resumen .num {
+    font-size: 55px;
+  }
+
+}
+
+@media (min-width: 768px) {
+
+  #Umg .resumen .counter,
+  #Umg .resumen .num {
+    font-size: 44px;
+  }
+
+}
+
+@media (min-width: 992px) {
+
+  #Umg .resumen .row {
+    width: 100%;
+  }
+
+  #Umg .resumen .counter,
+  #Umg .resumen .num {
+    font-size: 55px;
+  }
+
+}
+
+@media (min-width: 1200px) {
+
+  #Umg .resumen {
+    min-height: 480px;
+  }
+
+  #Umg .resumen .counter,
+  #Umg .resumen .num {
+    font-size: 46px;
+  }
+
+}
+
+@media (min-width: 1400px) {
+
+  #Umg .resumen .counter,
+  #Umg .resumen .num {
+    font-size: 55px;
+  }
+
+  #Umg .Estudiante {
+    right: -20px;
+  }
+
+  #Umg figure {
+    right: 45px;
+  }
+
+}.facultades .d-grid {
+  column-gap: calc( var(--bs-gutter-x) * 2);
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  row-gap: calc( var(--bs-gutter-x) * 2);
+}
+
+.facultades .card-header {
+  aspect-ratio: 1;
+}
+
+.facultades .card-img-top {
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  transition: .5s;
+}
+
+.facultades .col:hover .card-img-top {
+  transform: scale(1.2) rotate(-5deg);
+}
+
+.facultades .card-body h5 {
+  color: #063968;
+  font-family: "Urbanist-Regular";
+}
+
+.facultades h5 a {
+  height: 100%;
+  left: 0;
+  position: absolute;
+  top: 0;
+  width: 100%;
+}
+
+@media (min-width: 576px) {
+
+  .facultades .d-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .facultades .rounded-0.rounded-md-3 {
+    border-radius: var(--bs-border-radius-lg) !important;
+  }
+
+}
+
+@media (min-width: 768px) {
+
+  .facultades .d-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  
+}
+
+@media (min-width: 1200px) {
+
+  .facultades .d-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  
+}
+
+@media (min-width: 1400px) {
+
+  .facultades .d-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+
+}.Aula {
+  background: #c7f1ff;
+  color: #8f8e9c;
+}
+
+.Aula::before {
+  background: url('/img/index/Aula.before.svg');
+  background-position: top;
+  background-size: 100% 100%;
+  content: "";
+  display: block;
+  height: 30px;
+  left: 0;
+  position: absolute;
+  top: 0;
+  width: 100%;
+}
+
+.Aula h3.display-3 span {
+  font-family: "Lato-LightItalic";
+}
+
+.Aula .Escritorio::before {
+  background-image: url("/img/index/Escritorio.before.webp");
+  background-repeat: no-repeat;
+  background-size: 100% auto;
+  content: "";
+  display: block;
+  height: 105%;
+  left: -14%;
+  position: absolute;
+  top: 7%;
+  width: 105%;
+  z-index: -1;
+}
+
+.Aula .vistas-escritorio div:nth-child(1)::before,
+.Aula .vistas-escritorio div:nth-child(2)::before,
+.Aula .vistas-escritorio div:nth-child(3)::before {
+  border-right: #e18333 3px solid;
+  content: "";
+  display: block;
+  height: 50%;
+  position: absolute;
+  right: 1.5px;
+  top: 25%;
+  width: 3%;
+}
+
+.Aula .vistas-escritorio div:nth-child(2)::before {
+  display: none;
+}
+
+.Aula .vistas-escritorio div:nth-child(1)::after,
+.Aula .vistas-escritorio div:nth-child(2)::after {
+  border-bottom: #e18333 3px solid;
+  bottom: 1.5px;
+  content: "";
+  display: block;
+  right: 25%;
+  position: absolute;
+  width: 50%;
+}
+
+@media (min-width: 576px) {
+
+  .Aula::before {
+    height: 40px;
+  }
+
+}
+
+@media (min-width: 768px) {
+
+  .Aula::before {
+    height: 60px;
+  }
+
+  .Aula .vistas-escritorio div:nth-child(2)::before {
+    display: block;
+  }
+
+  .Aula .vistas-escritorio div:nth-child(1)::after,
+  .Aula .vistas-escritorio div:nth-child(2)::after {
+    display: none;
+  }
+
+  .Aula .aulas .btn {
+    height: 40px;
+    font-size: 20px;
+    width: 40px;
+  }
+
+}
+
+@media (min-width: 992px) {
+
+  .Aula .aulas .btn {
+    height: 30px;
+    font-size: initial;
+    width: 30px;
+  }
+
+}
+
+@media (min-width: 1200px) {
+
+  .Aula::before {
+    height: 80px;
+  }
+
+  .Aula h3.display-3 {
+    font-size: 4rem;
+  }
+
+  .Aula .aulas .btn {
+    height: 40px;
+    font-size: 20px;
+    width: 40px;
+  }
+
+}
+
+.Aula .swiper {
+  --swiper-navigation-size: 28px;
+
+  height: auto;
+  user-select: none;
+  width: 100%;
+
+  -ms-user-select: none;
+  -webkit-user-select: none;
+}
+
+.Aula .swiper-slide {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  font-size: 18px;
+  text-align: center;
+  width: 100%;
+}
+
+.Aula .swiper-slide img {
+  display: block;
+  height: 100%;
+  transition: .5s;
+  width: 100%;
+}
+
+.Aula .swiper-button-next,
+.Aula .swiper-button-prev {
+  border: 3px solid #58d0ff;
+  border-radius: 360px;
+  height: 50px;
+  width: 50px;
+}
+
+.Aula .swiper-button-next:after,
+.Aula .swiper-button-prev:after {
+  color: #58d0ff;
+  font-weight: bold;
+}
+
+.Aula .swiper-button-prev {
+  left: unset;
+  right: var(--swiper-navigation-sides-offset,10px);
+  top: calc(50% - 35px);
+}
+
+.Aula .swiper-button-next {
+  top: calc(50% + 35px);
+}
+
+@media (min-width: 768px) {
+
+  .Aula .swiper {
+    overflow-y: visible;
+  }
+
+  .Aula .swiper-button-next,
+  .Aula .swiper-button-prev {
+    bottom: -60px;
+    top: unset;
+  }
+
+  .Aula .swiper-button-next {
+    right: 20px;
+  }
+
+  .Aula .swiper-button-prev {
+    right: 80px;
+  }
+}
+
